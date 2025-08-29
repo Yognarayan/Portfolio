@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap - Yognarayan Sapkota CET138 ePortfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/sections.css">
+    <link rel="stylesheet" href="../assets/css/bootstrap-demo.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <!-- Enhanced styles MUST come after Bootstrap to override conflicts -->
+    <link rel="stylesheet" href="../assets/css/enhanced-styles.css">
+    
+    <style>
+    /* Bootstrap-specific navbar fixes */
+    .modern-nav {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        z-index: 1050 !important; /* Higher than Bootstrap's default z-index */
+        background: rgba(255, 255, 255, 0.95) !important;
+        backdrop-filter: blur(20px) !important;
+        border-bottom: 1px solid var(--border-primary) !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+    
+    [data-theme="dark"] .modern-nav {
+        background: rgba(15, 23, 42, 0.95) !important;
+        border-bottom-color: var(--border-primary) !important;
+    }
+    
+    /* Ensure nav container maintains proper positioning */
+    .nav-container {
+        margin: 0 !important;
+        padding: 0 var(--space-6) !important;
+        max-width: none !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+    
+    /* Reset any Bootstrap interference with flex layout */
+    .nav-links {
+        margin: 0 !important;
+        padding: 0 !important;
+        list-style: none !important;
+    }
+    
+    /* Ensure theme toggle stays in position */
+    .theme-toggle {
+        margin: 0 !important;
+        padding: 0 !important;
+        border: 2px solid var(--border-primary) !important;
+    }
+    </style>
+</head>
+<body>
+    <!-- Shared Navigation Container -->
+    <div id="navbar-container" data-active="bootstrap"></div>
+
+    <main class="section-main" style="margin-top: 100px; padding-top: 20px;">
+        <div class="section-header">
+            <h2>4. Bootstrap Framework</h2>
+            <p>Framework components and responsive grid system</p>
+            <div class="section-icons" aria-hidden="true">
+                <img src="../assets/images/technologies/bootstrap.png" class="section-icon" alt="Bootstrap logo icon">
+            </div>
+        </div>
+
+        <section id="explanation" class="explanation">
+            <h3>My Experience Using Bootstrap in Real Projects</h3>
+            <div class="content-grid">
+                <div class="text-content">
+                    <p>Implementing Bootstrap in this portfolio taught me that frameworks aren't just about speed - they're about <strong>consistency, maintainability, and team collaboration</strong>.</p>
+                    
+                    <h4>What I've Learned About Framework Usage:</h4>
+                    <ul>
+                        <li><strong>Rapid Prototyping</strong>: Bootstrap's grid and components let me focus on functionality rather than basic styling</li>
+                        <li><strong>Responsive Design</strong>: The mobile-first grid system handles complex layouts automatically</li>
+                        <li><strong>Accessibility</strong>: Bootstrap components include ARIA attributes and keyboard navigation by default</li>
+                        <li><strong>Customization Challenges</strong>: Understanding CSS specificity is crucial when overriding Bootstrap styles</li>
+                    </ul>
+                    
+                    <h4>Technical Integration Challenges I Solved:</h4>
+                    <ul>
+                        <li><strong>CSS Conflicts</strong>: Bootstrap's styles conflicted with my custom navbar - solved using CSS specificity and !important strategically</li>
+                        <li><strong>JavaScript Dependencies</strong>: Managing Bootstrap JS alongside custom scripts required careful initialization order</li>
+                        <li><strong>Performance</strong>: Only loading needed Bootstrap components to reduce bundle size</li>
+                        <li><strong>Theming</strong>: Implementing dark mode while maintaining Bootstrap's design system</li>
+                    </ul>
+                    
+                    <h4>Real-World Application:</h4>
+                    <ul>
+                        <li><strong>Form Validation</strong>: Used Bootstrap's validation classes with custom JavaScript logic</li>
+                        <li><strong>Responsive Cards</strong>: Bootstrap grid for automatic responsive behavior</li>
+                        <li><strong>Interactive Components</strong>: Modals, tooltips, and alerts for better user experience</li>
+                        <li><strong>Custom Styling</strong>: Extended Bootstrap with my own design system</li>
+                    </ul>
+                </div>
+                
+                <div class="code-example">
+                    <h5>Bootstrap Grid Examples:</h5>
+                    <pre><code>&lt;!-- Bootstrap Grid --&gt;
+&lt;div class="container"&gt;
+    &lt;div class="row"&gt;
+        &lt;div class="col-md-6"&gt;
+            Left column (50% on medium+)
+        &lt;/div&gt;
+        &lt;div class="col-md-6"&gt;
+            Right column (50% on medium+)
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Bootstrap Card --&gt;
+&lt;div class="card"&gt;
+    &lt;div class="card-header"&gt;
+        Card Title
+    &lt;/div&gt;
+    &lt;div class="card-body"&gt;
+        &lt;p class="card-text"&gt;Card content&lt;/p&gt;
+        &lt;a href="#" class="btn btn-primary"&gt;Button&lt;/a&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Bootstrap Utilities --&gt;
+&lt;div class="p-4 mb-3 bg-light rounded"&gt;
+    &lt;!-- p-4: padding, mb-3: margin-bottom, 
+         bg-light: background color --&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="evidence" class="evidence">
+            <h3>Evidence: Bootstrap Portfolio Page</h3>
+            
+            <div class="demo-explanation">
+                <h4>Bootstrap Features Demonstrated:</h4>
+                <ul>
+                    <li>Responsive Bootstrap navbar with collapse functionality</li>
+                    <li>Bootstrap grid system with different column layouts</li>
+                    <li>Card components for project display</li>
+                    <li>Form components with Bootstrap styling</li>
+                    <li>Button variations and utility classes</li>
+                    <li>Modal components for interactive content</li>
+                    <li>Responsive design with Bootstrap breakpoints</li>
+                </ul>
+            </div>
+
+            <!-- Bootstrap Demo -->
+            <div class="bootstrap-demo-container">
+                <h4>Live Bootstrap Example:</h4>
+                
+                <!-- Bootstrap Navbar -->
+                <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+                    <div class="container">
+                        <a class="navbar-brand fw-bold" href="#">Yognarayan Sapkota</a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#about">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#projects">Projects</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#contact">Contact</a>
+                                </li>
+                                <li class="nav-item">
+                                    <button class="btn btn-outline-light btn-sm ms-2" data-bs-toggle="modal" data-bs-target="#aboutModal">
+                                        More Info
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+
+                <!-- Hero Section with Bootstrap -->
+                <div class="bg-primary text-white py-5 mb-4 rounded">
+                    <div class="container text-center">
+                        <div class="row">
+                            <div class="col-lg-8 mx-auto">
+                                <h1 class="display-4 fw-bold">Full Stack Developer</h1>
+                                <p class="lead">Building modern web applications with Bootstrap and beyond</p>
+                                <a href="#projects" class="btn btn-light btn-lg">View My Work</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Section -->
+                <div class="container mb-5" id="about">
+                    <div class="row align-items-center">
+                        <div class="col-md-4 text-center mb-3">
+                            <div class="bg-secondary rounded-circle mx-auto d-flex align-items-center justify-content-center" style="width: 150px; height: 150px;">
+                                <span class="text-white fs-1 fw-bold">AC</span>
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            <h2 class="h3 mb-3">About Me</h2>
+                            <p class="text-muted">I'm a passionate full stack developer who loves using Bootstrap to create responsive, professional-looking websites quickly and efficiently.</p>
+                            
+                            <!-- Bootstrap Progress Bars -->
+                            <div class="mb-3">
+                                <label class="form-label">Bootstrap</label>
+                                <div class="progress">
+                                    <div class="progress-bar bg-primary" style="width: 95%">95%</div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Responsive Design</label>
+                                <div class="progress">
+                                    <div class="progress-bar bg-success" style="width: 90%">90%</div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Component Libraries</label>
+                                <div class="progress">
+                                    <div class="progress-bar bg-info" style="width: 88%">88%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projects Section with Bootstrap Cards -->
+                <div class="container mb-5" id="projects">
+                    <h2 class="text-center mb-4">Featured Projects</h2>
+                    <div class="row g-4">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-img-top bg-primary d-flex align-items-center justify-content-center" style="height: 200px;">
+                                    <i class="text-white" style="font-size: 3rem;">🌐</i>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Corporate Website</h5>
+                                    <p class="card-text">Professional business website built with Bootstrap components and custom styling.</p>
+                                    <div class="mb-3">
+                                        <span class="badge bg-primary me-1">Bootstrap</span>
+                                        <span class="badge bg-secondary me-1">Responsive</span>
+                                    </div>
+                                </div>
+                                <div class="card-footer bg-transparent">
+                                    <a href="#" class="btn btn-primary btn-sm">View Project</a>
+                                    <a href="#" class="btn btn-outline-secondary btn-sm">Source Code</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-img-top bg-success d-flex align-items-center justify-content-center" style="height: 200px;">
+                                    <i class="text-white" style="font-size: 3rem;">📱</i>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Mobile App Landing</h5>
+                                    <p class="card-text">Mobile-first landing page showcasing an app with Bootstrap's grid system.</p>
+                                    <div class="mb-3">
+                                        <span class="badge bg-success me-1">Mobile-First</span>
+                                        <span class="badge bg-info me-1">Grid System</span>
+                                    </div>
+                                </div>
+                                <div class="card-footer bg-transparent">
+                                    <a href="#" class="btn btn-success btn-sm">View Project</a>
+                                    <a href="#" class="btn btn-outline-secondary btn-sm">Source Code</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-img-top bg-warning d-flex align-items-center justify-content-center" style="height: 200px;">
+                                    <i class="text-white" style="font-size: 3rem;">🛒</i>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">E-Commerce Store</h5>
+                                    <p class="card-text">Online store with Bootstrap components, modals, and form validation.</p>
+                                    <div class="mb-3">
+                                        <span class="badge bg-warning me-1">E-Commerce</span>
+                                        <span class="badge bg-danger me-1">Modals</span>
+                                    </div>
+                                </div>
+                                <div class="card-footer bg-transparent">
+                                    <a href="#" class="btn btn-warning btn-sm">View Project</a>
+                                    <a href="#" class="btn btn-outline-secondary btn-sm">Source Code</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enhanced Contact Section with Modern Floating Label Form -->
+                <div class="container mb-5" id="contact">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <div class="modern-card">
+                                <div class="card-header" style="background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary)); color: white;">
+                                    <h3 class="card-title mb-0" style="color: white;">Get In Touch</h3>
+                                </div>
+                                <div class="card-body">
+                                    <form id="bootstrapContactForm" class="modern-form" style="padding: 0; box-shadow: none; border: none;">
+                                        <div class="form-grid">
+                                            <div class="floating-label-group">
+                                                <input type="text" class="floating-label-input" id="firstName" name="firstName" placeholder=" " required>
+                                                <label for="firstName" class="floating-label">First Name</label>
+                                            </div>
+                                            
+                                            <div class="floating-label-group">
+                                                <input type="text" class="floating-label-input" id="lastName" name="lastName" placeholder=" " required>
+                                                <label for="lastName" class="floating-label">Last Name</label>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="floating-label-group">
+                                            <input type="email" class="floating-label-input" id="email" name="email" placeholder=" " required>
+                                            <label for="email" class="floating-label">Email Address</label>
+                                        </div>
+                                        
+                                        <div class="floating-label-group">
+                                            <select class="floating-label-input form-select" id="subject" name="subject" required>
+                                                <option value=""></option>
+                                                <option value="general">General Inquiry</option>
+                                                <option value="project">Project Discussion</option>
+                                                <option value="collaboration">Collaboration</option>
+                                            </select>
+                                            <label for="subject" class="floating-label">Subject</label>
+                                        </div>
+                                        
+                                        <div class="floating-label-group">
+                                            <textarea class="floating-label-input form-textarea" id="message" name="message" placeholder=" " rows="4" required></textarea>
+                                            <label for="message" class="floating-label">Message</label>
+                                        </div>
+                                        
+                                        <div style="margin-bottom: 1.5rem;">
+                                            <label style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-secondary); font-size: var(--text-sm);">
+                                                <input type="checkbox" id="newsletter" name="newsletter" style="margin: 0;">
+                                                Subscribe to newsletter
+                                            </label>
+                                        </div>
+                                        
+                                        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                                            <button type="submit" class="btn-modern btn-primary">Send Message</button>
+                                            <button type="reset" class="btn-modern btn-secondary">Reset Form</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bootstrap Modal -->
+                <div class="modal fade" id="aboutModal" tabindex="-1">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title">About Bootstrap</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                            </div>
+                            <div class="modal-body">
+                                <p>This page demonstrates various Bootstrap components:</p>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">✅ Responsive Navbar</li>
+                                    <li class="list-group-item">✅ Grid System</li>
+                                    <li class="list-group-item">✅ Card Components</li>
+                                    <li class="list-group-item">✅ Form Validation</li>
+                                    <li class="list-group-item">✅ Modal Dialogs</li>
+                                    <li class="list-group-item">✅ Utility Classes</li>
+                                </ul>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                <button type="button" class="btn btn-primary">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bootstrap-features">
+                <h4>Bootstrap Grid System Demonstration:</h4>
+                <div class="container-fluid">
+                    <div class="row mb-2">
+                        <div class="col-12 bg-light border p-2 text-center">col-12 (100% width)</div>
+                    </div>
+                    <div class="row mb-2">
+                        <div class="col-6 bg-light border p-2 text-center">col-6</div>
+                        <div class="col-6 bg-light border p-2 text-center">col-6</div>
+                    </div>
+                    <div class="row mb-2">
+                        <div class="col-4 bg-light border p-2 text-center">col-4</div>
+                        <div class="col-4 bg-light border p-2 text-center">col-4</div>
+                        <div class="col-4 bg-light border p-2 text-center">col-4</div>
+                    </div>
+                    <div class="row mb-2">
+                        <div class="col-lg-3 col-md-6 bg-light border p-2 text-center">col-lg-3 col-md-6</div>
+                        <div class="col-lg-3 col-md-6 bg-light border p-2 text-center">col-lg-3 col-md-6</div>
+                        <div class="col-lg-3 col-md-6 bg-light border p-2 text-center">col-lg-3 col-md-6</div>
+                        <div class="col-lg-3 col-md-6 bg-light border p-2 text-center">col-lg-3 col-md-6</div>
+                    </div>
+                </div>
+                
+                <p class="mt-3"><strong>Resize your browser</strong> to see how the grid responds at different breakpoints!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p><a href="css.html">← Previous: CSS</a> | <a href="../index.html">Back to Portfolio</a> | Section 4 of 5 | <a href="javascript.html">Next: JavaScript →</a></p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/bootstrap-demo.js"></script>
+    <script src="../assets/js/animations.js"></script>
+    <script src="../assets/js/enhanced-interactions.js"></script>
+    <script src="../assets/js/navbar.js"></script>
+</body>
+</html>

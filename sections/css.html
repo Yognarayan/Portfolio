@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/sections.css">
+    <link rel="stylesheet" href="../assets/css/css-demo.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <link rel="stylesheet" href="../assets/css/enhanced-styles.css">
+</head>
+<body>
+    <!-- Shared Navigation Container -->
+    <div id="navbar-container" data-active="css"></div>
+
+    <main class="section-main" style="margin-top: 100px; padding-top: 20px;">
+        <div class="section-header">
+            <h2>3. CSS - Cascading Style Sheets</h2>
+            <p>Styling, layout, and responsive design</p>
+            <div class="section-icons" aria-hidden="true">
+                <img src="../assets/images/technologies/css.png" class="section-icon" alt="CSS3 logo icon">
+            </div>
+        </div>
+
+        <section id="explanation" class="explanation">
+            <h3>How I've Mastered CSS Through This Portfolio</h3>
+            <div class="content-grid">
+                <div class="text-content">
+                    <p>Building this portfolio's visual design taught me that <strong>CSS is far more than styling</strong> - it's about creating user experiences, managing complexity, and building maintainable systems.</p>
+                    
+                    <h4>Advanced Techniques I've Implemented:</h4>
+                    <ul>
+                        <li><strong>CSS Architecture</strong>: Modular stylesheets (main.css, sections.css, enhanced-styles.css) for maintainability</li>
+                        <li><strong>Custom Properties</strong>: CSS variables for consistent theming and easy dark mode implementation</li>
+                        <li><strong>Modern Layout</strong>: Flexbox for component layout, CSS Grid for page structure</li>
+                        <li><strong>Performance Optimization</strong>: Efficient selectors, minimal reflows, optimized animations</li>
+                    </ul>
+                    
+                    <h4>Real-World Problem Solving:</h4>
+                    <ul>
+                        <li><strong>Responsive Design</strong>: Mobile-first approach with strategic breakpoints (576px, 768px, 992px)</li>
+                        <li><strong>Browser Compatibility</strong>: Vendor prefixes and fallbacks for older browsers</li>
+                        <li><strong>Accessibility</strong>: High contrast ratios, focus indicators, reduced motion support</li>
+                        <li><strong>Maintainability</strong>: Logical naming conventions, grouped properties, documented code</li>
+                    </ul>
+                    
+                    <h4>Technical Achievements in This Portfolio:</h4>
+                    <ul>
+                        <li><strong>Dynamic Theming</strong>: CSS custom properties enable instant light/dark mode switching</li>
+                        <li><strong>Smooth Animations</strong>: 60fps animations using transform and opacity only</li>
+                        <li><strong>Responsive Typography</strong>: Fluid type scaling using clamp() functions</li>
+                        <li><strong>Component System</strong>: Reusable CSS classes for cards, buttons, forms</li>
+                    </ul>
+                </div>
+                
+                <div class="code-example">
+                    <h5>CSS Examples:</h5>
+                    <pre><code>/* CSS Grid Layout */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* Flexbox Layout */
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CSS Variables */
+:root {
+    --primary-color: #667eea;
+    --secondary-color: #764ba2;
+}
+
+/* Hover Effects */
+.button {
+    background: var(--primary-color);
+    transition: transform 0.3s ease;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="css-technologies">
+            <h3>CSS & Styling Technologies</h3>
+            <div class="tech-showcase">
+                <div class="tech-category">
+                    <h4>Styling & Frameworks</h4>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <img src="../assets/images/technologies/css.png" alt="CSS3" class="tech-logo">
+                            <span>CSS3</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="../assets/images/technologies/bootstrap.png" alt="Bootstrap" class="tech-logo">
+                            <span>Bootstrap</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="../assets/images/technologies/js.png" alt="Sass/SCSS" class="tech-logo">
+                            <span>Preprocessors</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category">
+                    <h4>Design & Layout</h4>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <img src="../assets/images/technologies/html.png" alt="Flexbox" class="tech-logo">
+                            <span>Flexbox</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="../assets/images/technologies/css.png" alt="Grid" class="tech-logo">
+                            <span>CSS Grid</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="../assets/images/technologies/rocket12.png" alt="Animations" class="tech-logo">
+                            <span>Animations</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="evidence" class="evidence">
+            <h3>Evidence: Styled Profile Page with CSS</h3>
+            
+            <div class="demo-explanation">
+                <h4>CSS Features Demonstrated:</h4>
+                <ul>
+                    <li>External CSS stylesheet for separation of concerns</li>
+                    <li>CSS Grid layout for responsive project cards</li>
+                    <li>Flexbox for navigation and form alignment</li>
+                    <li>Hover effects and smooth transitions</li>
+                    <li>Media queries for mobile responsiveness</li>
+                    <li>CSS variables for consistent theming</li>
+                    <li>Box model manipulation with padding and margins</li>
+                </ul>
+            </div>
+
+            <!-- CSS Styled Demo -->
+            <div class="css-demo-container">
+                <h4>Live CSS-Styled Example:</h4>
+                <div class="styled-profile">
+                    <header class="profile-header">
+                        <div class="profile-info">
+                            <div class="profile-avatar"></div>
+                            <div class="profile-text">
+                                <h1>Yognarayan Sapkota</h1>
+                                <p class="profile-title">Frontend Developer</p>
+                            </div>
+                        </div>
+                        <nav class="profile-nav">
+                            <a href="#about" class="nav-link">About</a>
+                            <a href="#skills" class="nav-link">Skills</a>
+                            <a href="#projects" class="nav-link">Projects</a>
+                            <a href="#contact" class="nav-link">Contact</a>
+                        </nav>
+                    </header>
+
+                    <main class="profile-main">
+                        <section id="about" class="profile-section">
+                            <h2>About Me</h2>
+                            <p>I'm Yognarayan Sapkota, a dedicated student in CET138 Full Stack Development. I'm passionate about creating beautiful, accessible, and user-friendly web experiences. This profile demonstrates my understanding of modern CSS techniques and responsive design principles.</p>
+                        </section>
+
+                        <section id="skills" class="profile-section">
+                            <h2>Technical Skills</h2>
+                            <div class="skills-grid">
+                                <div class="skill-card">
+                                    <h3>HTML5</h3>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 95%"></div>
+                                    </div>
+                                    <span class="skill-level">Expert</span>
+                                </div>
+                                <div class="skill-card">
+                                    <h3>CSS3</h3>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 90%"></div>
+                                    </div>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                                <div class="skill-card">
+                                    <h3>JavaScript</h3>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 85%"></div>
+                                    </div>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                                <div class="skill-card">
+                                    <h3>Responsive Design</h3>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 92%"></div>
+                                    </div>
+                                    <span class="skill-level">Expert</span>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section id="projects" class="profile-section">
+                            <h2>Featured Projects</h2>
+                            <div class="projects-grid">
+                                <article class="project-card">
+                                    <div class="project-image"></div>
+                                    <div class="project-content">
+                                        <h3>E-Commerce Website</h3>
+                                        <p>Responsive online store built with CSS Grid and Flexbox</p>
+                                        <div class="project-tags">
+                                            <span class="tag">CSS Grid</span>
+                                            <span class="tag">Responsive</span>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <article class="project-card">
+                                    <div class="project-image"></div>
+                                    <div class="project-content">
+                                        <h3>Portfolio Website</h3>
+                                        <p>Personal portfolio with smooth animations and transitions</p>
+                                        <div class="project-tags">
+                                            <span class="tag">CSS Animations</span>
+                                            <span class="tag">Mobile-First</span>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <article class="project-card">
+                                    <div class="project-image"></div>
+                                    <div class="project-content">
+                                        <h3>Dashboard UI</h3>
+                                        <p>Modern dashboard interface with CSS variables and themes</p>
+                                        <div class="project-tags">
+                                            <span class="tag">CSS Variables</span>
+                                            <span class="tag">Dark Theme</span>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </section>
+
+                        <section id="contact" class="profile-section">
+                            <h2>Get In Touch</h2>
+                            <form class="modern-form contact-form">
+                                <div class="form-grid">
+                                    <div class="floating-label-group">
+                                        <input type="text" class="floating-label-input" id="contact-name" name="contact-name" placeholder=" " required>
+                                        <label for="contact-name" class="floating-label">First Name</label>
+                                    </div>
+                                    <div class="floating-label-group">
+                                        <input type="text" class="floating-label-input" id="contact-last-name" name="contact-last-name" placeholder=" " required>
+                                        <label for="contact-last-name" class="floating-label">Last Name</label>
+                                    </div>
+                                </div>
+                                
+                                <div class="floating-label-group">
+                                    <input type="email" class="floating-label-input" id="contact-email" name="contact-email" placeholder=" " required>
+                                    <label for="contact-email" class="floating-label">Email Address</label>
+                                </div>
+                                
+                                <div class="floating-label-group">
+                                    <input type="text" class="floating-label-input" id="contact-subject" name="contact-subject" placeholder=" " required>
+                                    <label for="contact-subject" class="floating-label">Subject</label>
+                                </div>
+                                
+                                <div class="floating-label-group">
+                                    <textarea class="floating-label-input form-textarea" id="contact-message" name="contact-message" placeholder=" " rows="5" required></textarea>
+                                    <label for="contact-message" class="floating-label">Message</label>
+                                </div>
+                                
+                                <button type="submit" class="btn-modern btn-primary">Send Message</button>
+                            </form>
+                        </section>
+                    </main>
+
+                    <footer class="profile-footer">
+                        <p>&copy; 2025 yognarayan sapkota. Designed with CSS Grid and Flexbox.</p>
+                    </footer>
+                </div>
+            </div>
+
+            <div class="responsive-demo">
+                <h4>Responsive Design Features:</h4>
+                <p><strong>Resize your browser window</strong> to see the responsive design in action:</p>
+                <ul>
+                    <li><strong>Desktop (> 768px)</strong>: 3-column project grid, horizontal navigation</li>
+                    <li><strong>Tablet (768px)</strong>: 2-column project grid, compact layout</li>
+                    <li><strong>Mobile (< 568px)</strong>: Single column, stacked navigation</li>
+                </ul>
+                
+                <div class="media-query-demo">
+                    <div class="breakpoint-indicator">
+                        <span class="current-breakpoint">Current view: <strong id="breakpoint-text">Desktop</strong></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p><a href="html.html">← Previous: HTML</a> | <a href="../index.html">Back to Portfolio</a> | Section 3 of 5 | <a href="bootstrap.html">Next: Bootstrap →</a></p>
+    </footer>
+
+    <script src="../assets/js/css-demo.js"></script>
+    <script src="../assets/js/animations.js"></script>
+    <script src="../assets/js/enhanced-interactions.js"></script>
+    <script src="../assets/js/navbar.js"></script>
+</body>
+</html>

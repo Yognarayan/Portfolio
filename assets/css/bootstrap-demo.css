@@ -1,0 +1,217 @@
+/* Bootstrap Demo Specific Styles */
+.bootstrap-demo-container {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 2rem 0;
+    border: 2px solid #dee2e6;
+}
+
+.bootstrap-demo-container h4 {
+    color: #333;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Enhance Bootstrap components */
+.navbar-brand {
+    font-size: 1.5rem !important;
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.progress {
+    height: 0.75rem;
+}
+
+.bootstrap-features {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 2rem 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.bootstrap-features h4 {
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+/* Custom styling for grid demonstration */
+.bootstrap-features .col-12,
+.bootstrap-features .col-6,
+.bootstrap-features .col-4,
+.bootstrap-features [class*="col-"] {
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+/* Form validation styling enhancement */
+.was-validated .form-control:valid {
+    border-color: #198754;
+}
+
+.was-validated .form-control:invalid {
+    border-color: #dc3545;
+}
+
+/* Success alert styling */
+.alert-success {
+    border-left: 4px solid #198754;
+}
+
+/* Custom modal content */
+.modal-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .bootstrap-demo-container {
+        padding: 1rem;
+    }
+    
+    .display-4 {
+        font-size: 2rem !important;
+    }
+    
+    .bootstrap-features {
+        padding: 1rem;
+    }
+}
+
+/* Animation for progress bars */
+.progress-bar {
+    transition: width 2s ease-in-out;
+}
+
+/* Loading state for forms */
+.btn-loading {
+    position: relative;
+}
+
+.btn-loading::after {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    margin: auto;
+    border: 2px solid transparent;
+    border-top-color: #ffffff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Dark Mode Styles for Bootstrap Demo */
+[data-theme="dark"] .bootstrap-demo-container {
+    background: var(--bg-secondary, #1e293b);
+    border-color: var(--border-primary, #475569);
+    color: var(--text-primary, #f1f5f9);
+}
+
+[data-theme="dark"] .bootstrap-demo-container h4 {
+    color: var(--text-primary, #f1f5f9);
+}
+
+[data-theme="dark"] .bootstrap-features {
+    background: var(--bg-secondary, #1e293b);
+    color: var(--text-primary, #f1f5f9);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+[data-theme="dark"] .bootstrap-features h4 {
+    color: var(--text-primary, #f1f5f9);
+}
+
+[data-theme="dark"] .bootstrap-features .col-12,
+[data-theme="dark"] .bootstrap-features .col-6,
+[data-theme="dark"] .bootstrap-features .col-4,
+[data-theme="dark"] .bootstrap-features [class*="col-"] {
+    background: var(--bg-tertiary, #334155) !important;
+    border-color: var(--border-primary, #475569) !important;
+    color: var(--text-primary, #f1f5f9) !important;
+}
+
+[data-theme="dark"] .card {
+    background: var(--bg-secondary, #1e293b);
+    border-color: var(--border-primary, #475569);
+    color: var(--text-primary, #f1f5f9);
+}
+
+[data-theme="dark"] .card-body {
+    color: var(--text-primary, #f1f5f9);
+}
+
+[data-theme="dark"] .card-title {
+    color: var(--text-primary, #f1f5f9);
+}
+
+[data-theme="dark"] .card-text {
+    color: var(--text-secondary, #e2e8f0);
+}
+
+[data-theme="dark"] .card-footer {
+    background: var(--bg-tertiary, #334155);
+    border-color: var(--border-primary, #475569);
+}
+
+[data-theme="dark"] .progress {
+    background: var(--bg-tertiary, #334155);
+}
+
+[data-theme="dark"] .form-label {
+    color: var(--text-secondary, #e2e8f0);
+}
+
+[data-theme="dark"] .modern-card .card-header {
+    background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+    color: var(--bg-primary, #0f172a);
+}
+
+[data-theme="dark"] .modern-card .card-body {
+    background: var(--bg-secondary, #1e293b);
+    color: var(--text-primary, #f1f5f9);
+}
+
+[data-theme="dark"] .modal-content {
+    background: var(--bg-secondary, #1e293b);
+    color: var(--text-primary, #f1f5f9);
+}
+
+[data-theme="dark"] .modal-header {
+    border-color: var(--border-primary, #475569);
+}
+
+[data-theme="dark"] .modal-footer {
+    border-color: var(--border-primary, #475569);
+}
+
+[data-theme="dark"] .modal-body {
+    color: var(--text-primary, #f1f5f9);
+}
+
+[data-theme="dark"] .list-group-item {
+    background: var(--bg-tertiary, #334155);
+    border-color: var(--border-primary, #475569);
+    color: var(--text-primary, #f1f5f9);
+}

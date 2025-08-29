@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/sections.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <link rel="stylesheet" href="../assets/css/enhanced-styles.css">
+</head>
+<body>
+    <!-- Shared Navigation Container -->
+    <div id="navbar-container" data-active="html"></div>
+
+    <main class="section-main" style="margin-top: 100px; padding-top: 20px;">
+        <div class="section-header">
+            <h2>2. HTML - HyperText Markup Language</h2>
+            <p>Semantic markup and document structure</p>
+            <div class="section-icons" aria-hidden="true">
+                <img src="../assets/images/technologies/html.png" class="section-icon" alt="HTML5 logo icon">
+            </div>
+        </div>
+
+        <section id="explanation" class="explanation">
+            <h3>My Understanding of HTML's Role in Web Development</h3>
+            <div class="content-grid">
+                <div class="text-content">
+                    <p>Building this portfolio taught me that <strong>HTML isn't just markup</strong> - it's the foundation that determines accessibility, SEO performance, and how well other technologies can integrate with your content.</p>
+                    
+                    <h4>Key Insights I've Gained:</h4>
+                    <ul>
+                        <li><strong>Semantic Structure</strong>: Using &lt;nav&gt;, &lt;main&gt;, &lt;section&gt; isn't just for organization - it creates meaning for screen readers and search engines</li>
+                        <li><strong>Accessibility First</strong>: Proper labels, ARIA attributes, and heading hierarchy make sites usable for everyone</li>
+                        <li><strong>Performance Impact</strong>: Clean HTML structure affects CSS cascade efficiency and JavaScript DOM queries</li>
+                        <li><strong>Future-Proofing</strong>: Semantic HTML remains stable while CSS and JavaScript frameworks change</li>
+                    </ul>
+                    
+                    <h4>How I Applied This Knowledge:</h4>
+                    <ul>
+                        <li><strong>Navigation</strong>: Used &lt;nav&gt; with proper ARIA roles for screen reader compatibility</li>
+                        <li><strong>Forms</strong>: Every input has associated labels for accessibility</li>
+                        <li><strong>Content Structure</strong>: Logical heading hierarchy (h1→h2→h3) for SEO and readability</li>
+                        <li><strong>Interactive Elements</strong>: Proper button vs. link usage based on functionality</li>
+                    </ul>
+                    
+                    <p><strong>Real Impact:</strong> This portfolio passes WCAG accessibility guidelines and has clean semantic structure that search engines can understand.</p>
+                </div>
+                
+                <div class="code-example">
+                    <h5>HTML5 Semantic Structure Example:</h5>
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Semantic HTML Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Site Title&lt;/h1&gt;
+        &lt;nav&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="#home"&gt;Home&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+    
+    &lt;main&gt;
+        &lt;section id="home"&gt;
+            &lt;h2&gt;Welcome Section&lt;/h2&gt;
+            &lt;p&gt;Content here...&lt;/p&gt;
+        &lt;/section&gt;
+        
+        &lt;article&gt;
+            &lt;h2&gt;Article Title&lt;/h2&gt;
+            &lt;p&gt;Article content...&lt;/p&gt;
+        &lt;/article&gt;
+    &lt;/main&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;&copy; 2025 Example Site&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="html-technologies">
+            <h3>HTML & Related Technologies</h3>
+            <div class="tech-showcase">
+                <div class="tech-category">
+                    <h4>Core Web Technologies</h4>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <img src="../assets/images/technologies/html.png" alt="HTML5" class="tech-logo">
+                            <span>HTML5</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="../assets/images/technologies/css.png" alt="CSS3" class="tech-logo">
+                            <span>CSS3</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="../assets/images/technologies/js.png" alt="JavaScript" class="tech-logo">
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category">
+                    <h4>Development Tools</h4>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <img src="../assets/images/technologies/github.png" alt="Git/GitHub" class="tech-logo">
+                            <span>Git/GitHub</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="../assets/images/technologies/bootstrap.png" alt="Bootstrap" class="tech-logo">
+                            <span>Bootstrap</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="../assets/images/technologies/rocket12.png" alt="Web Standards" class="tech-logo">
+                            <span>Web Standards</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="evidence" class="evidence">
+            <h3>Evidence: Semantic HTML Profile Page</h3>
+            
+            <div class="demo-explanation">
+                <h4>Demonstration Features:</h4>
+                <ul>
+                    <li>Proper HTML5 semantic structure</li>
+                    <li>Accessible form with labels and proper input types</li>
+                    <li>Semantic headings hierarchy (h1, h2, h3)</li>
+                    <li>Navigation with proper list structure</li>
+                    <li>Images with descriptive alt text</li>
+                    <li>Valid HTML5 markup</li>
+                </ul>
+            </div>
+
+            <!-- Live HTML Demo -->
+            <div class="html-structure">
+                <h4>Live Semantic HTML Example:</h4>
+                <div class="semantic-example">
+                    <header>
+                        <h1>Yognarayan Sapkota - Web Developer</h1>
+                        <nav>
+                            <ul class="semantic-nav-list">
+                                <li><a href="#about" class="semantic-nav-link">About</a></li>
+                                <li><a href="#projects" class="semantic-nav-link">Projects</a></li>
+                                <li><a href="#contact" class="semantic-nav-link">Contact</a></li>
+                            </ul>
+                        </nav>
+                    </header>
+                    
+                    <main>
+                        <section id="about">
+                            <h2>About Me</h2>
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23667eea'/%3E%3Ctext x='50' y='50' text-anchor='middle' dy='.3em' fill='white' font-family='Arial' font-size='14'%3EProfile%3C/text%3E%3C/svg%3E" 
+                                 alt="Profile photo of John Doe, web developer" 
+                                 class="semantic-profile-img">
+                            <p>I am a passionate web developer with experience in HTML, CSS, and JavaScript. I love creating accessible and user-friendly websites.</p>
+                            
+                            <h3>Skills</h3>
+                            <ul>
+                                <li>HTML5 & Semantic Markup</li>
+                                <li>CSS3 & Responsive Design</li>
+                                <li>JavaScript & DOM Manipulation</li>
+                                <li>Web Accessibility (WCAG)</li>
+                            </ul>
+                        </section>
+                        
+                        <section id="projects">
+                            <h2>My Projects</h2>
+                            <article>
+                                <h3>ePortfolio Website</h3>
+                                <p>A comprehensive portfolio demonstrating full stack development skills using semantic HTML, modern CSS, and interactive JavaScript.</p>
+                            </article>
+                            
+                            <article>
+                                <h3>Responsive Landing Page</h3>
+                                <p>A mobile-first responsive website built with HTML5 and CSS Grid, featuring accessibility best practices.</p>
+                            </article>
+                        </section>
+                    </main>
+                    
+                    <footer>
+                        <section id="contact">
+                            <h2>Contact Me</h2>
+                            <form action="#" method="post" class="semantic-form">
+                                <div class="semantic-form-group">
+                                    <label for="name" class="semantic-form-label">Your Name:</label>
+                                    <input type="text" id="name" name="name" required class="semantic-form-input">
+                                </div>
+                                
+                                <div class="semantic-form-group">
+                                    <label for="email" class="semantic-form-label">Email Address:</label>
+                                    <input type="email" id="email" name="email" required class="semantic-form-input">
+                                </div>
+                                
+                                <div class="semantic-form-group">
+                                    <label for="message" class="semantic-form-label">Message:</label>
+                                    <textarea id="message" name="message" rows="4" required class="semantic-form-textarea"></textarea>
+                                </div>
+                                
+                                <button type="submit" class="semantic-form-button">Send Message</button>
+                            </form>
+                        </section>
+                        
+                        <p class="semantic-footer-text">&copy; 2025 yognarayan sapkota. All rights reserved.</p>
+                    </footer>
+                </div>
+            </div>
+            
+            <div class="demo-explanation">
+                <h4>Accessibility Features Demonstrated:</h4>
+                <ul>
+                    <li><strong>Semantic Structure</strong>: Proper use of header, nav, main, section, article, footer</li>
+                    <li><strong>Form Labels</strong>: Every input has an associated label with proper for/id relationship</li>
+                    <li><strong>Image Alt Text</strong>: Descriptive alt attribute for profile image</li>
+                    <li><strong>Heading Hierarchy</strong>: Logical h1 → h2 → h3 structure</li>
+                    <li><strong>Navigation</strong>: Proper list structure for navigation menu</li>
+                    <li><strong>Form Validation</strong>: Required attributes and proper input types</li>
+                </ul>
+                
+                <p><em>💡 This demonstrates my understanding of semantic HTML, accessibility best practices, and proper document structure without any CSS styling.</em></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p><a href="../index.html">← Back to Portfolio</a> | Section 2 of 5 | <a href="css.html">Next: CSS →</a></p>
+    </footer>
+
+    <script src="../assets/js/animations.js"></script>
+    <script src="../assets/js/enhanced-interactions.js"></script>
+    <script src="../assets/js/navbar.js"></script>
+</body>
+</html>

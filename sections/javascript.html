@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/sections.css">
+    <link rel="stylesheet" href="../assets/css/javascript-demo.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+    <link rel="stylesheet" href="../assets/css/enhanced-styles.css">
+</head>
+<body>
+    <!-- Shared Navigation Container -->
+    <div id="navbar-container" data-active="javascript"></div>
+
+    <main class="section-main" style="margin-top: 100px; padding-top: 20px;">
+        <div class="section-header">
+            <h2>5. JavaScript</h2>
+            <p>DOM manipulation and interactivity</p>
+            <div class="section-icons" aria-hidden="true">
+                <img src="../assets/images/technologies/js.png" class="section-icon" alt="JavaScript logo icon">
+            </div>
+        </div>
+
+        <section id="explanation" class="explanation">
+            <h3>How JavaScript Transformed My Understanding of Web Development</h3>
+            <div class="content-grid">
+                <div class="text-content">
+                    <p>Building the interactive features in this portfolio revealed that <strong>JavaScript isn't just about adding effects</strong> - it's about creating meaningful user experiences and managing application state.</p>
+                    
+                    <h4>Key Realizations From Building This Portfolio:</h4>
+                    <ul>
+                        <li><strong>State Management</strong>: Every interactive feature requires careful planning of how data flows and changes</li>
+                        <li><strong>Performance Matters</strong>: Inefficient DOM queries and event handlers can make interfaces sluggish</li>
+                        <li><strong>User Experience</strong>: Good JavaScript is invisible - users notice when things work smoothly</li>
+                        <li><strong>Error Handling</strong>: Robust applications gracefully handle unexpected user input</li>
+                    </ul>
+                    
+                    <h4>Advanced Techniques I've Implemented:</h4>
+                    <ul>
+                        <li><strong>Event Delegation</strong>: Efficient handling of dynamic content in my todo list</li>
+                        <li><strong>Local Storage Integration</strong>: Persisting user preferences and data across sessions</li>
+                        <li><strong>Real-time Validation</strong>: Immediate feedback on form inputs without page reloads</li>
+                        <li><strong>Modular Architecture</strong>: Separate files for different functionalities (navbar.js, enhanced-interactions.js)</li>
+                    </ul>
+                    
+                    <h4>Problem-Solving Examples:</h4>
+                    <ul>
+                        <li><strong>Theme Persistence</strong>: Using localStorage to remember user's dark/light mode preference</li>
+                        <li><strong>Form Validation</strong>: Custom validation logic that provides helpful, specific error messages</li>
+                        <li><strong>Dynamic Content</strong>: Building a todo list that updates in real-time and maintains state</li>
+                        <li><strong>Cross-browser Compatibility</strong>: Writing code that works consistently across modern browsers</li>
+                    </ul>
+                </div>
+                
+                <div class="code-example">
+                    <h5>JavaScript Examples:</h5>
+                    <pre><code>// DOM Manipulation
+const button = document.getElementById('myButton');
+const heading = document.querySelector('h1');
+
+// Event Handling
+button.addEventListener('click', function() {
+    heading.textContent = 'Button clicked!';
+    heading.style.color = 'blue';
+});
+
+// Form Validation
+function validateForm() {
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    
+    if (name === '' || email === '') {
+        alert('Please fill in all fields');
+        return false;
+    }
+    
+    if (!email.includes('@')) {
+        alert('Please enter a valid email');
+        return false;
+    }
+    
+    return true;
+}
+
+// Dark Mode Toggle
+function toggleTheme() {
+    const body = document.body;
+    
+    if (body.classList.contains('dark-theme')) {
+        body.classList.remove('dark-theme');
+        localStorage.setItem('theme', 'light');
+    } else {
+        body.classList.add('dark-theme');
+        localStorage.setItem('theme', 'dark');
+    }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="js-skills-section">
+            <h3>JavaScript & Related Technologies</h3>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <img src="../assets/images/technologies/js.png" alt="JavaScript" class="skill-icon">
+                    <h4>JavaScript (ES6+)</h4>
+                    <p>Modern JavaScript features, async/await, modules</p>
+                </div>
+                <div class="skill-item">
+                    <img src="../assets/images/technologies/jquery.png" alt="jQuery" class="skill-icon">
+                    <h4>jQuery</h4>
+                    <p>DOM manipulation and AJAX requests</p>
+                </div>
+                <div class="skill-item">
+                    <img src="../assets/images/technologies/node.png" alt="Node.js" class="skill-icon">
+                    <h4>Node.js</h4>
+                    <p>Server-side JavaScript development</p>
+                </div>
+                <div class="skill-item">
+                    <img src="../assets/images/technologies/angular.png" alt="Angular/React" class="skill-icon">
+                    <h4>Frontend Frameworks</h4>
+                    <p>React, Angular for complex applications</p>
+                </div>
+                <div class="skill-item">
+                    <img src="../assets/images/technologies/github.png" alt="Version Control" class="skill-icon">
+                    <h4>Version Control</h4>
+                    <p>Git, GitHub for code management</p>
+                </div>
+                <div class="skill-item">
+                    <img src="../assets/images/technologies/bootstrap.png" alt="CSS Frameworks" class="skill-icon">
+                    <h4>CSS Frameworks</h4>
+                    <p>Bootstrap, Tailwind CSS integration</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="evidence" class="evidence">
+            <h3>Evidence: Interactive JavaScript Demonstrations</h3>
+            
+            <div class="demo-explanation">
+                <h4>Live Working Demonstrations of My JavaScript Skills:</h4>
+                <p>Each demo below is fully functional and demonstrates specific JavaScript concepts in action:</p>
+                <ul>
+                    <li><strong>Demo 1 - Form Validation</strong>: Real-time input validation with custom error messaging</li>
+                    <li><strong>Demo 2 - Theme Toggle</strong>: Dark/light mode with localStorage persistence (try the button in top-right!)</li>
+                    <li><strong>Demo 3 - Todo Application</strong>: Full CRUD operations with filtering and data persistence</li>
+                    <li><strong>Demo 4 - Dynamic Content</strong>: Random content generation with state tracking</li>
+                </ul>
+                <p><em>💡 These aren't just examples - they're working applications that demonstrate production-ready JavaScript techniques.</em></p>
+            </div>
+
+            <!-- JavaScript Demo 1: Form Validation -->
+            <div class="js-demo-section">
+                <h4>Demo 1: Advanced Form Validation with Floating Labels</h4>
+                <div class="demo-container">
+                    <form id="validationForm" class="modern-form">
+                        <div class="floating-label-group">
+                            <input type="text" class="floating-label-input" id="fullName" name="fullName" placeholder=" " required>
+                            <label for="fullName" class="floating-label">Full Name</label>
+                        </div>
+                        
+                        <div class="floating-label-group">
+                            <input type="email" class="floating-label-input" id="userEmail" name="userEmail" placeholder=" " required>
+                            <label for="userEmail" class="floating-label">Email Address</label>
+                        </div>
+                        
+                        <div class="floating-label-group">
+                            <input type="number" class="floating-label-input" id="userAge" name="userAge" placeholder=" " min="13" max="120" required>
+                            <label for="userAge" class="floating-label">Age</label>
+                        </div>
+                        
+                        <div class="floating-label-group">
+                            <input type="password" class="floating-label-input" id="userPassword" name="userPassword" placeholder=" " required>
+                            <label for="userPassword" class="floating-label">Password</label>
+                            <div class="password-strength" style="margin-top: 0.5rem;">
+                                <div class="strength-bar" id="strengthBar" style="height: 4px; background: var(--border-primary); border-radius: 2px; overflow: hidden;">
+                                    <div style="height: 100%; width: 0%; background: var(--error); transition: all 0.3s ease;"></div>
+                                </div>
+                                <span class="strength-text" id="strengthText" style="font-size: var(--text-sm); color: var(--text-tertiary); margin-top: 0.25rem; display: block;">Enter password</span>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn-modern btn-primary" id="submitBtn" disabled>Submit Form</button>
+                    </form>
+                    
+                    <div id="formResult" class="form-result" style="display: none;"></div>
+                </div>
+            </div>
+
+            <!-- JavaScript Demo 2: Dark Mode Toggle -->
+            <div class="js-demo-section">
+                <h4>Demo 2: Dark Mode Toggle (Try the button in top-right corner!)</h4>
+                <div class="theme-demo">
+                    <p>This page supports dark mode switching using JavaScript and localStorage. The theme preference is saved and persists across page reloads.</p>
+                    <div class="theme-preview">
+                        <div class="theme-card light-preview">
+                            <h5>Light Theme</h5>
+                            <p>Clean and bright interface</p>
+                        </div>
+                        <div class="theme-card dark-preview">
+                            <h5>Dark Theme</h5>
+                            <p>Easy on the eyes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JavaScript Demo 3: To-Do List -->
+            <div class="js-demo-section">
+                <h4>Demo 3: Interactive To-Do List</h4>
+                <div class="todo-container">
+                    <div class="todo-header">
+                        <h5>My Tasks</h5>
+                        <div class="todo-stats">
+                            <span>Total: <span id="totalTasks">0</span></span>
+                            <span>Completed: <span id="completedTasks">0</span></span>
+                        </div>
+                    </div>
+                    
+                    <div class="todo-input">
+                        <input type="text" id="taskInput" placeholder="Enter a new task..." maxlength="100">
+                        <button id="addTaskBtn">Add Task</button>
+                    </div>
+                    
+                    <div class="todo-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="active">Active</button>
+                        <button class="filter-btn" data-filter="completed">Completed</button>
+                    </div>
+                    
+                    <ul id="todoList" class="todo-list">
+                        <!-- Tasks will be added here dynamically -->
+                    </ul>
+                    
+                    <div class="todo-actions">
+                        <button id="clearCompleted">Clear Completed</button>
+                        <button id="clearAll">Clear All</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JavaScript Demo 4: Dynamic Content -->
+            <div class="js-demo-section">
+                <h4>Demo 4: Dynamic Content Generator</h4>
+                <div class="content-generator">
+                    <div class="generator-controls">
+                        <label for="contentType">Content Type:</label>
+                        <select id="contentType">
+                            <option value="quote">Inspirational Quote</option>
+                            <option value="fact">Fun Fact</option>
+                            <option value="tip">Programming Tip</option>
+                        </select>
+                        <button id="generateBtn">Generate Content</button>
+                    </div>
+                    
+                    <div id="generatedContent" class="generated-content">
+                        <p>Click "Generate Content" to see dynamic content!</p>
+                    </div>
+                    
+                    <div class="generation-stats">
+                        <p>Content generated: <span id="generationCount">0</span> times</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="demo-explanation">
+                <h4>Technical Implementation:</h4>
+                <ul>
+                    <li><strong>Real-time Validation</strong>: Input events trigger immediate feedback</li>
+                    <li><strong>Local Storage</strong>: Theme and to-do data persist between sessions</li>
+                    <li><strong>Event Delegation</strong>: Efficient handling of dynamic content</li>
+                    <li><strong>DOM Manipulation</strong>: Creating, modifying, and removing elements</li>
+                    <li><strong>CSS Class Management</strong>: Dynamic styling based on state</li>
+                    <li><strong>Array Methods</strong>: Filter, map, and reduce for data processing</li>
+                </ul>
+                
+                <p><em>💡 These demonstrations show practical JavaScript applications that enhance user experience and provide real interactivity.</em></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p><a href="bootstrap.html">← Previous: Bootstrap</a> | <a href="../index.html">Back to Portfolio</a> | Section 5 of 5</p>
+    </footer>
+
+    <script src="../assets/js/javascript-demo.js"></script>
+    <script src="../assets/js/animations.js"></script>
+    <script src="../assets/js/enhanced-interactions.js"></script>
+    
+    <script>
+    // Dedicated Demo 4 script
+    document.addEventListener('DOMContentLoaded', function() {
+        const demo4ContentData = {
+            quote: [
+                "The only way to do great work is to love what you do. - Steve Jobs",
+                "Innovation distinguishes between a leader and a follower. - Steve Jobs",
+                "Code is like humor. When you have to explain it, it's bad. - Cory House"
+            ],
+            fact: [
+                "The first computer bug was an actual bug - a moth trapped in a Harvard Mark II computer in 1947.",
+                "JavaScript was created in just 10 days by Brendan Eich in 1995.",
+                "Python was named after the British comedy series 'Monty Python's Flying Circus'."
+            ],
+            tip: [
+                "Always comment your code - your future self will thank you!",
+                "Use meaningful variable names that describe what the data represents.",
+                "Test your code frequently to catch errors early."
+            ]
+        };
+        
+        const demo4Select = document.getElementById('contentType');
+        const demo4Button = document.getElementById('generateBtn');
+        const demo4Content = document.getElementById('generatedContent');
+        const demo4Count = document.getElementById('generationCount');
+        
+        let demo4Counter = parseInt(localStorage.getItem('demo4Count')) || 0;
+        
+        if (demo4Count) {
+            demo4Count.textContent = demo4Counter;
+        }
+        
+        if (demo4Button && demo4Select && demo4Content) {
+            demo4Button.onclick = function() {
+                const selectedType = demo4Select.value;
+                const contentArray = demo4ContentData[selectedType];
+                
+                if (contentArray && contentArray.length > 0) {
+                    const randomContent = contentArray[Math.floor(Math.random() * contentArray.length)];
+                    demo4Content.innerHTML = '<p><strong>' + randomContent + '</strong></p>';
+                    
+                    demo4Counter++;
+                    if (demo4Count) {
+                        demo4Count.textContent = demo4Counter;
+                    }
+                    localStorage.setItem('demo4Count', demo4Counter.toString());
+                }
+            };
+        }
+    });
+    </script>
+    <script src="../assets/js/navbar.js"></script>
+</body>
+</html>
